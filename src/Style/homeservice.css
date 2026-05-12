@@ -587,7 +587,7 @@
   .trust-item p {
     padding-left: 0;
     margin: 0;
-    font-size: 0.9rem;   /* 0.8 is too small for readability */
+    font-size: 0.9rem;   
     line-height: 1.5;
     text-align: left;
     max-width: 100%;
